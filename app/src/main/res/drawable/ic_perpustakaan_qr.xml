@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Latar Belakang Hijau Zamrud Literasi -->
+    <path
+        android:fillColor="#065F46"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- 4 Sudut Bingkai Pemindai QR -->
+    <path
+        android:fillColor="#6EE7B7"
+        android:pathData="M20,24h12v3H23v9h-3V24zM76,24h12v12h-3v-9h-9V24zM20,72h3v9h9v3H20V72zM85,72h3v12H76v-3h9V72z" />
+    <!-- Sampul Luar Buku (Oranye-Emas) -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M25,46h58v32c0,2.2 -1.8,4 -4,4H29c-2.2,0 -4,-1.8 -4,-4V46z" />
+    <!-- Halaman Kiri Buku Terbuka -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,43c8,-2 18,-1 25,3v32c-7,-3 -17,-4 -25,-2V43z" />
+    <!-- Halaman Kanan Buku Terbuka -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M80,43c-8,-2 -18,-1 -25,3v32c7,-3 17,-4 25,-2V43z" />
+    <!-- Garis Teks pada Halaman Buku -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M33,52h15v2H33zM33,58h15v2H33zM33,64h12v2H33zM60,52h15v2H60zM60,58h15v2H60zM63,64h12v2H63z" />
+</vector>
