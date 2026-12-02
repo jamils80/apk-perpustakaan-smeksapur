@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Lapisan 1: Ikon Buku Terbuka & Bingkai QR Perpustakaan -->
+    <item android:drawable="@drawable/ic_perpustakaan_qr" />
+
+    <!-- Lapisan 2: Logo SMKN 1 Purwoasri disisipkan di atas buku terbuka -->
+    <item
+        android:drawable="@drawable/logo_sekolah"
+        android:width="26dp"
+        android:height="26dp"
+        android:gravity="top|center_horizontal"
+        android:top="24dp" />
+</layer-list>
